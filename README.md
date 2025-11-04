@@ -117,7 +117,6 @@ The `src/pages/` directory contains the main application pages, each serving a s
 
 Current Deployment Strategy:
 - *Lovable Platform* - Automated deployment through Lovable's infrastructure
-- *Staging URL*: https://lovable.dev/projects/0cf81d0d-8ccc-4abe-ab2a-5c038e991d74
 - *Production Deployment*: One-click publish through Lovable interface
 
   
